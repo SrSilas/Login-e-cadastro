@@ -1,0 +1,51 @@
+body{
+    margin:0;
+    padding:0;
+    background-color: #636262;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#corpo-login{
+    background-color: #fff;
+    border-radius: 15px;
+    margin: 0 auto;
+    margin-top: 10%;
+    width:30%;
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0px 0px 10px 0px #000;
+}
+#form-login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+input{
+    border-radius: 20px;
+    border-style: solid;
+    padding: 3%;
+    background-color: transparent;
+    font-size: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 70%;
+}
+#btnEntrar{
+    width: 30%;
+    background-color: #8d0808;
+    color: #fff;
+    border: none;
+}
+h2{
+    margin-top: 0%;
+}
+a{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #8d0808;
+    margin-top: 10px;
+}
