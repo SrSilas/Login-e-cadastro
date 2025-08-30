@@ -3,6 +3,14 @@
     if(!isset($_SESSION['login']) || !isset($_SESSION['pass'])){
         header("Location: index.html");
     }
+    else{
+        include("conexao.php");
+        $email = $_SESSION['login'];
+        $sql = "SELECT * FROM usuarios WHERE email_usuario = '$email'";
+        $result = mysqli_query($conexao, $sql);
+        $result = mysqli_fetch_array($result);
+        $nome  = $result['nome_usuario'];
+    }
 ?>
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -14,7 +22,8 @@
 </head>
 <body>
     <?php
-        echo "<h2> Bem vindo, ".$_SESSION['login']."!<h2>";
+        echo "<h2> Bem vindo, ".$nome."!<h2>";
     ?>
+    <a href="logout.php">Sair</a>
 </body>
 </html>

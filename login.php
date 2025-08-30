@@ -5,7 +5,7 @@
     $pass = $_POST['pass'];
 
     if(isset($_POST['btnEntrar'])){
-        $sql = "SELECT * FROM logins WHERE email_login = '$login' AND senha_usuario = '$pass'";
+        $sql = "SELECT * FROM logins WHERE email_login = '$login' AND senha_usuario = md5('$pass')";
         $result = mysqli_query($conexao, $sql);
         $row  = mysqli_num_rows($result);
         if($row == 1){

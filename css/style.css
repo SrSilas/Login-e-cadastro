@@ -4,18 +4,28 @@ body{
     background-color: #636262;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-#corpo-login{
-    background-color: #fff;
-    border-radius: 15px;
+#corpoForms
+{
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    width: 70%;
     margin: 0 auto;
-    margin-top: 10%;
+    margin-top: 2%;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px 0px #000;
+    overflow: hidden;
+}
+#corpo-login{
+    flex:1;
+    background-color: #fff;
     width:30%;
     padding: 5%;
     display: flex;
     flex-direction: column;
     align-items: center;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    box-shadow: 0px 0px 10px 0px #000;
+    justify-content: center;
 }
 #form-login{
     display: flex;
@@ -25,7 +35,7 @@ body{
     gap: 10px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-input{
+input,select{
     border-radius: 20px;
     border-style: solid;
     padding: 3%;
@@ -33,6 +43,10 @@ input{
     font-size: 100%;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     width: 70%;
+}
+select{
+    width: 77%;
+    border: solid 2px #636262;
 }
 #btnEntrar{
     width: 30%;
