@@ -1,5 +1,8 @@
 <?php
     session_start();
+    header("Cache-Control: no-cache, must-revalidate, max-age=0");
+    header("Pragma: no-cache");
+    header("Expires: 0 ");
     if(!isset($_SESSION['login']) || !isset($_SESSION['pass'])){
         header("Location: index.html");
     }
@@ -25,5 +28,6 @@
         echo "<h2> Bem vindo, ".$nome."!<h2>";
     ?>
     <a href="logout.php">Sair</a>
+    <script src="js/script.js"></script>
 </body>
 </html>
